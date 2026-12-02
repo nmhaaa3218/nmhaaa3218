@@ -1,4 +1,4 @@
-<h1 align="center">Ha Manh Nguyen</h1>
+<h1 align="center">Manh Ha Nguyen</h1>
 <p align="center"><b>Master of Engineering: Computer Science Student @ KU Leuven | AI/ML Engineer (AI & Finance)</b></p>
 
 <h3 align="center">
